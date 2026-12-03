@@ -98,6 +98,19 @@ Expected graduation May 2026 · CGPA 9.34 / 10
 
 ---
 
+## Find me online
+
+| Platform | Profile |
+|---|---|
+| LinkedIn | [linkedin.com/in/jenish-barvaliya-4b5312369](https://linkedin.com/in/jenish-barvaliya-4b5312369) |
+| GitHub | [github.com/jenish2917](https://github.com/jenish2917) |
+| X | [@jenish2917](https://x.com/jenish2917) |
+| Reddit | [u/jenish2917](https://www.reddit.com/user/jenish2917/) |
+| YouTube | [@jenishbarvaliya4948](https://www.youtube.com/@jenishbarvaliya4948) |
+| Email | [jenishbarvaliya2012@gmail.com](mailto:jenishbarvaliya2012@gmail.com) |
+
+---
+
 ## Stack
 
 `Python` `FastAPI` `Django REST` `Celery` `Redis` `PostgreSQL` `pgvector` `Elasticsearch`
