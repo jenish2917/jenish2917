@@ -2,7 +2,13 @@
 
 **AI/ML engineer building production software end to end** — real-time computer vision, multi-modal GenAI systems, FastAPI backends, and the React front ends on top.
 
-Surat, Gujarat, India · [jenishbarvaliya2012@gmail.com](mailto:jenishbarvaliya2012@gmail.com) · +91 9510007247 · Open to freelance and remote roles
+Surat, Gujarat, India · Open to freelance and remote roles
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jenish--barvaliya-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/jenish-barvaliya-4b5312369)
+[![GitHub](https://img.shields.io/badge/GitHub-jenish2917-181717?logo=github&logoColor=white)](https://github.com/jenish2917)
+[![Email](https://img.shields.io/badge/Email-jenishbarvaliya2012@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:jenishbarvaliya2012@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91%2095100%207247-25D366?logo=whatsapp&logoColor=white)](tel:+919510007247)
+[![Portfolio](https://img.shields.io/badge/Portfolio-live%20site-4B32C3?logo=vercel&logoColor=white)](https://github.com/jenish2917/jenish-barvaliya-portfolio)
 
 ---
 
@@ -16,8 +22,8 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 
 **AI/ML Engineer — [Krira AI](https://kriraai.com)** · Surat, India · Jan 2026 – Aug 2026
 
-- Architected an end-to-end real-time visual inspection pipeline (positional printing QC): high-speed screen capture, fabric localisation with YOLO, DINOv2/DINOv3 visual encoders and a 5-head neural architecture emitting hardware signals at **<0.5s latency**, cutting fabric waste by 35%+ (~₹2.9 Cr annual saving)
-- Engineered an asynchronous multi-modal evaluation engine (exam grading) combining document OCR, CV page stitching and splitting, and rubric-grounded LLM scoring of handwritten answers — grading turnaround went from weeks to minutes per paper
+- Architected an end-to-end real-time visual inspection pipeline ([positional printing QC](https://www.kriraai.com/case-studies/positional-printing-qc-automation)): high-speed screen capture, fabric localisation with YOLO, DINOv2/DINOv3 visual encoders and a 5-head neural architecture emitting hardware signals at **<0.5s latency**, cutting fabric waste by 35%+ (~₹2.9 Cr annual saving)
+- Engineered an asynchronous multi-modal evaluation engine ([OSM AI exam grading](https://www.kriraai.com/case-studies/osm-ai-exam-grading-automation)) combining document OCR, CV page stitching and splitting, and rubric-grounded LLM scoring of handwritten answers — grading turnaround went from weeks to minutes per paper
 - Built an automated scraping and SEO intelligence pipeline with Scrapling and NLP classification: backlink discovery, domain authority verification, content categorisation
 - Orchestrated batch model inference across Yotta Cloud GPU clusters through high-throughput FastAPI microservices and async task queues; production MLOps and model-serving workflows
 
@@ -79,8 +85,8 @@ Expected graduation May 2026 · CGPA 9.34 / 10
 
 ## Certifications
 
-- Foundation Course on Green Skills and Artificial Intelligence — Skills4Future, AICTE & Edunet Foundation (Mar 2025)
-- GenAI Powered Data Analytics Job Simulation — Forage (Jun 2025)
+- [Foundation Course on Green Skills and Artificial Intelligence](https://drive.google.com/file/d/1-Y9t-30E50JBxOdNqH-DiH6p8uGiFokG/view) — Skills4Future, AICTE & Edunet Foundation (Mar 2025)
+- [GenAI Powered Data Analytics Job Simulation](https://drive.google.com/file/d/1ugUh0pVpMiMgldPnV-DbVi7WWZvwQAip/view) — Forage (Jun 2025)
 
 ---
 
