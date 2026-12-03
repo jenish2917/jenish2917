@@ -20,6 +20,14 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 
 ## Experience
 
+**Freelance AI & Full-Stack Engineer — Independent** · Remote · Aug 2026 – Present
+
+- Built **CADFlow** ([cad-converter](https://github.com/jenish2917/cad-converter)): CAD conversion where every file gets a preflight report with specific warning codes, hard blockers are refused instead of producing silently broken output, and accuracy is never claimed without measured ground truth — backed by a golden regression suite
+- Delivered **NODALALI** ([realestalePlatform](https://github.com/jenish2917/realestalePlatform)), a real estate platform spanning a FastAPI backend (async SQLAlchemy, Alembic, Celery, Redis, Elasticsearch), a React 19 web app and an Expo mobile app from one monorepo
+- Shipped a [social media scheduler](https://github.com/jenish2917/social_media_app) across 13+ platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, per-platform cropping and social listening
+- Built the [Ashraya Architects](https://github.com/jenish2917/ashraya-architects) site on Next.js 16 / React 19 / Tailwind v4 with client-managed content and a palette derived from the brand logo
+- Client work is under NDA; architecture and code walkthroughs available on request
+
 **AI/ML Engineer — [Krira AI](https://kriraai.com)** · Surat, India · Jan 2026 – Aug 2026
 
 - Architected an end-to-end real-time visual inspection pipeline ([positional printing QC](https://www.kriraai.com/case-studies/positional-printing-qc-automation)): high-speed screen capture, fabric localisation with YOLO, DINOv2/DINOv3 visual encoders and a 5-head neural architecture emitting hardware signals at **<0.5s latency**, cutting fabric waste by 35%+ (~₹2.9 Cr annual saving)
