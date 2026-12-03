@@ -1,58 +1,102 @@
 # Jenish Barvaliya
 
-**AI/ML engineer building production software end to end** — Python/FastAPI services, React/TypeScript front ends, and the AI layer in between. Based in Surat, India. Open to freelance work and remote full-time roles.
+**AI/ML engineer building production software end to end** — real-time computer vision, multi-modal GenAI systems, FastAPI backends, and the React front ends on top.
 
-I care about the unglamorous parts: honest error handling, real tests, and systems that tell you when they are unsure instead of quietly producing something wrong.
-
----
-
-## What I actually build
-
-**LLM and agent systems.** Retrieval, tool calling, rubric-grounded evaluation, multi-step workflows — plus the eval harness that proves the output is good instead of just plausible.
-
-**Computer vision and document pipelines.** Floorplan vectorisation with DINOv2, real-time detection at sub-0.5s latency, CAD conversion with preflight validation, OCR into structured data.
-
-**Full-stack products.** Django REST or FastAPI on the back, React/TypeScript on the front, Postgres, Redis and Celery queues, Docker deploys, Playwright E2E coverage.
+Surat, Gujarat, India · [jenishbarvaliya2012@gmail.com](mailto:jenishbarvaliya2012@gmail.com) · +91 9510007247 · Open to freelance and remote roles
 
 ---
 
-## Selected work
+## Summary
 
-| Project | What it is | Stack |
+AI/ML engineer with 8+ months building real-time computer vision systems, multi-modal GenAI engines and scalable ML infrastructure. Production work spans zero-latency visual inspection (DINOv2, YOLO, high-speed screen capture), rubric-grounded LLM evaluation, scraping and SEO intelligence pipelines, and FastAPI microservices on cloud GPU clusters. I care about the unglamorous parts: honest error handling, real tests, and systems that say when they are unsure instead of quietly producing something wrong.
+
+---
+
+## Experience
+
+**AI/ML Engineer — Krira AI** · Surat, India · Jan 2026 – Aug 2026
+
+- Architected an end-to-end real-time visual inspection pipeline (positional printing QC): high-speed screen capture, fabric localisation with YOLO, DINOv2/DINOv3 visual encoders and a 5-head neural architecture emitting hardware signals at **<0.5s latency**, cutting fabric waste by 35%+ (~₹2.9 Cr annual saving)
+- Engineered an asynchronous multi-modal evaluation engine (exam grading) combining document OCR, CV page stitching and splitting, and rubric-grounded LLM scoring of handwritten answers — grading turnaround went from weeks to minutes per paper
+- Built an automated scraping and SEO intelligence pipeline with Scrapling and NLP classification: backlink discovery, domain authority verification, content categorisation
+- Orchestrated batch model inference across Yotta Cloud GPU clusters through high-throughput FastAPI microservices and async task queues; production MLOps and model-serving workflows
+
+**AI/ML Engineer Intern — Elite Technocrats** · Surat, India · May 2025 – Jun 2025
+
+- Built and deployed an AI documentation automation tool with Django and React, cutting manual documentation time by 60%
+- Architected a data pipeline for preprocessing and validating large datasets, holding 99% data integrity for downstream NLP and ML work
+
+---
+
+## Projects — all 28 repositories
+
+### AI, computer vision and document automation
+
+| Repository | What it does | Stack |
 |---|---|---|
-| **[SmartGriev](https://github.com/jenish2917/smartgriev)** | AI civic grievance platform for Indian citizens — complaint filing in 12 Indian languages, AI classification, voice and image input, GPS capture, live tracking. [Live demo](https://smartgriev.vercel.app) | React · TypeScript · Django REST · Gemini |
-| **[a2a-registry](https://github.com/jenish2917/a2a-registry)** | Production-ready Agent Registry for the A2A protocol: registration, skill/tag discovery, semantic search over embeddings, health monitoring, Docker deploy | TypeScript · PostgreSQL · pgvector · Redis |
-| **[EasyArch](https://github.com/jenish2917/EasyArch)** | AI architectural design automation — reads plot plans, applies building-code constraints, and generates DWG output. Multi-task DINOv2 model for category, layout and constraint prediction | Python · PyTorch · DINOv2 |
-| **[computer-vision](https://github.com/jenish2917/computer-vision)** | Detection and segmentation experiments, model training and evaluation | Python · OpenCV · PyTorch |
-| **[social_media_app](https://github.com/jenish2917/social_media_app)** *(private)* | Social media scheduler across 13+ platforms with a Gemini + Imagen 4 image pipeline, media library with per-platform cropping, and social listening | Django · React · Vite · Gemini |
-| **[CADFlow](https://github.com/jenish2917/cad-converter)** *(private)* | Honest CAD conversion: a preflight report with specific warning codes per file, hard blockers refused rather than silently broken output, and no accuracy claim without measured ground truth | Python · CAD tooling |
-| **[NODALALI](https://github.com/jenish2917/realestalePlatform)** *(private)* | Real estate platform monorepo — FastAPI backend with async SQLAlchemy, Celery and Elasticsearch, React 19 web app, Expo mobile app | FastAPI · React 19 · Expo · Elasticsearch |
+| **[smartgriev](https://github.com/jenish2917/smartgriev)** | AI civic grievance platform for Indian citizens: complaints in 12 Indian languages, Gemini chatbot, YOLOv8 image defect analysis, voice and image input, GPS capture, live tracking. 140+ Playwright E2E tests. [Live](https://smartgriev.vercel.app) | React · TypeScript · Django REST · Gemini |
+| **[EasyArch](https://github.com/jenish2917/EasyArch)** *(private)* | Architectural design automation: DINOv2 floorplan vectorisation to DWG with 95%+ category accuracy, multi-task PyTorch model with progressive resolution training (128→384px), 70% loss improvement | PyTorch · DINOv2 · CAD |
+| **[cad-converter](https://github.com/jenish2917/cad-converter)** *(private)* | CADFlow — honest CAD conversion: per-file preflight report with specific warning codes, hard blockers refused instead of producing silently broken output, golden regression suite, no accuracy claim without measured ground truth | Python · CAD tooling |
+| **[computer-vision](https://github.com/jenish2917/computer-vision)** | Detection, segmentation, training and evaluation experiments | Python · OpenCV · PyTorch |
+| **[ashwam-ml-assessment](https://github.com/jenish2917/ashwam-ml-assessment)** | Evidence-grounded extraction, stability analysis and production monitoring exercises, each with its own CLI package | Python |
+| **[mitting_angent](https://github.com/jenish2917/mitting_angent)** *(private)* | Action-item detection dataset — 1M labelled examples across corporate, government, tech, academic and healthcare text, built for BERT training | Python · BERT |
+| **[agent](https://github.com/jenish2917/agent)** | Coding assistant running on a free local GLM-4 model, no paid APIs | Python · GLM-4 |
+| **[dream11-team-predictor](https://github.com/jenish2917/dream11-team-predictor)** | ML model predicting optimal Dream11 fantasy teams for IPL matches | Python · JavaScript |
+| **[movie_recomendation_system](https://github.com/jenish2917/movie_recomendation_system)** | Streamlit app recommending movies by similarity | Python · Streamlit |
+| **[Email-sms_spam_detection](https://github.com/jenish2917/Email-sms_spam_detection)** | Spam classification on SMS and email text | Python · scikit-learn |
+| **[daily-news-reels](https://github.com/jenish2917/daily-news-reels)** | Automation for turning daily news into short-form reels | Python |
 
-Private repos are client and product work; I am happy to walk through the architecture and code on a call.
+### Full-stack products and platforms
+
+| Repository | What it does | Stack |
+|---|---|---|
+| **[a2a-registry](https://github.com/jenish2917/a2a-registry)** | Production-ready Agent Registry for the A2A protocol: registration, skill/tag discovery, semantic search over embeddings, health monitoring, Docker deploy, sub-100ms queries | TypeScript · PostgreSQL · pgvector · Redis |
+| **[realestalePlatform](https://github.com/jenish2917/realestalePlatform)** *(private)* | NODALALI real estate monorepo: FastAPI backend with async SQLAlchemy, Alembic, Celery, Redis and Elasticsearch; React 19 web app; Expo mobile app | FastAPI · React 19 · Expo |
+| **[social_media_app](https://github.com/jenish2917/social_media_app)** *(private)* | Scheduler across 13+ social platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, media library with per-platform cropping, and social listening | Django · React · Vite · Gemini |
+| **[ashraya-architects](https://github.com/jenish2917/ashraya-architects)** *(private)* | Architecture studio site: Next.js 16 / React 19 / Tailwind v4 with an HCP content structure, client-managed content and a palette derived from the logo | Next.js · React 19 · Tailwind |
+| **[news-app](https://github.com/jenish2917/news-app)** *(private)* | Privacy-focused Android app with encrypted messaging, calls and media sharing | Python · Android |
+| **[code-docgen](https://github.com/jenish2917/code-docgen)** | Upload source code, get structured documentation back | Django REST · React · DeepSeek |
+| **[Ashraya_web](https://github.com/jenish2917/Ashraya_web)** | React + Vite build for an architecture practice | React · Vite |
+| **[jenish-barvaliya-portfolio](https://github.com/jenish2917/jenish-barvaliya-portfolio)** | Portfolio site with 3D animations, timeline experience section and project showcase | React · Three.js · Django REST |
+
+### Coursework, practice and assignments
+
+| Repository | What it is |
+|---|---|
+| **[Machine-Learning](https://github.com/jenish2917/Machine-Learning)** · **[Deep-Learning](https://github.com/jenish2917/Deep-Learning)** · **[Python](https://github.com/jenish2917/Python)** | Notebook collections — algorithms implemented from scratch and worked through by hand |
+| **[summer-internship](https://github.com/jenish2917/summer-internship)** | Internship work: housing-price and Iris datasets, plus trading-strategy backtests (EMA, MACD, RSI, MFI, Keltner, ADX) |
+| **[sem_5](https://github.com/jenish2917/sem_5)** · **[sem_6](https://github.com/jenish2917/sem_6)** | Semester project and lab work |
+| **[jala_project](https://github.com/jenish2917/jala_project)** | JALA Academy training assignments |
+| **[Prodigy-InfoTech-tasks](https://github.com/jenish2917/Prodigy-InfoTech-tasks)** | Web development internship tasks |
+| **[CLG_AI](https://github.com/jenish2917/CLG_AI)** | Fork — college AI project collaboration |
+
+---
+
+## Education
+
+**B.Tech, Information Technology** — Sarvajanik College of Engineering and Technology, Surat
+Expected graduation May 2026 · CGPA 9.34 / 10
+
+## Certifications
+
+- Foundation Course on Green Skills and Artificial Intelligence — Skills4Future, AICTE & Edunet Foundation (Mar 2025)
+- GenAI Powered Data Analytics Job Simulation — Forage (Jun 2025)
 
 ---
 
 ## Stack
 
 `Python` `FastAPI` `Django REST` `Celery` `Redis` `PostgreSQL` `pgvector` `Elasticsearch`
+`PyTorch` `OpenCV` `DINOv2/v3` `YOLO` `Gemini` `OpenAI`
 `TypeScript` `React` `Next.js` `Vite` `Tailwind`
-`PyTorch` `OpenCV` `DINOv2` `YOLO` `Gemini` `OpenAI`
-`Docker` `Playwright` `GitHub Actions`
+`Docker` `Playwright` `Scrapling` `Yotta GPU Cloud` `GitHub Actions`
 
 ---
 
 ## Currently
 
-- Building CAD conversion tooling with a quality-first pipeline (preflight validation, golden regression tests, honest confidence reporting)
+- Building CAD conversion tooling with a quality-first pipeline: preflight validation, golden regression tests, honest confidence reporting
 - 5,800+ contributions in 2026 across client and personal work
 - Taking on freelance projects — AI features, document automation, full-stack builds
-
----
-
-## Get in touch
-
-- Email: **jenishbarvaliya2012@gmail.com**
-- Portfolio: [jenish-barvaliya-portfolio](https://github.com/jenish2917/jenish-barvaliya-portfolio)
-- Open to remote work worldwide, comfortable with async and IST overlap for US/EU teams
 
 <sub>If you are hiring for something involving AI that has to work in production, not just in a demo — that is the work I want.</sub>
