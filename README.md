@@ -8,7 +8,6 @@ Surat, Gujarat, India · Open to freelance and remote roles
 [![GitHub](https://img.shields.io/badge/GitHub-jenish2917-181717?logo=github&logoColor=white)](https://github.com/jenish2917)
 [![Email](https://img.shields.io/badge/Email-jenishbarvaliya2012@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:jenishbarvaliya2012@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-%2B91%2095100%207247-25D366?logo=whatsapp&logoColor=white)](tel:+919510007247)
-[![Portfolio](https://img.shields.io/badge/Portfolio-live%20site-4B32C3?logo=vercel&logoColor=white)](https://github.com/jenish2917/jenish-barvaliya-portfolio)
 
 ---
 
@@ -43,7 +42,7 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 
 ---
 
-## Projects — all 28 repositories
+## Projects
 
 ### AI, computer vision and document automation
 
@@ -73,7 +72,6 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 | **[news-app](https://github.com/jenish2917/news-app)** *(private)* | Privacy-focused Android app with encrypted messaging, calls and media sharing | Python · Android |
 | **[code-docgen](https://github.com/jenish2917/code-docgen)** | Upload source code, get structured documentation back | Django REST · React · DeepSeek |
 | **[Ashraya_web](https://github.com/jenish2917/Ashraya_web)** | React + Vite build for an architecture practice | React · Vite |
-| **[jenish-barvaliya-portfolio](https://github.com/jenish2917/jenish-barvaliya-portfolio)** | Portfolio site with 3D animations, timeline experience section and project showcase | React · Three.js · Django REST |
 
 ### Coursework, practice and assignments
 
