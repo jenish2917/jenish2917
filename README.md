@@ -48,7 +48,7 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 
 | Repository | What it does | Stack |
 |---|---|---|
-| **[smartgriev](https://github.com/jenish2917/smartgriev)** | AI civic grievance platform for Indian citizens: complaints in 12 Indian languages, Gemini chatbot, YOLOv8 image defect analysis, multilingual sentiment at 87% accuracy, voice and image input, GPS capture, live tracking. 140+ Playwright E2E tests. [Live](https://smartgriev.vercel.app) | React · TypeScript · Django REST · Gemini |
+| **[smartgriev](https://github.com/jenish2917/smartgriev)** | AI civic grievance platform for Indian citizens: complaints in 12 Indian languages, Gemini chatbot, YOLOv8 image defect analysis, multilingual sentiment at 87% accuracy, voice and image input, GPS capture, live tracking. 140+ Playwright E2E tests. | React · TypeScript · Django REST · Gemini |
 | **[EasyArch](https://github.com/jenish2917/EasyArch)** *(private)* | Architectural design automation: DINOv2 floorplan vectorisation to DWG with 95%+ category accuracy, multi-task PyTorch model with progressive resolution training (128→384px), 70% loss improvement | PyTorch · DINOv2 · CAD |
 | **[cad-converter](https://github.com/jenish2917/cad-converter)** *(private)* | CADFlow — honest CAD conversion: per-file preflight report with specific warning codes, hard blockers refused instead of producing silently broken output, golden regression suite, no accuracy claim without measured ground truth | Python · CAD tooling |
 | **[computer-vision](https://github.com/jenish2917/computer-vision)** | Detection, segmentation, training and evaluation experiments | Python · OpenCV · PyTorch |
