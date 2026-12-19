@@ -1,13 +1,13 @@
 # Jenish Barvaliya
 
-**AI/ML engineer building production software end to end** — real-time computer vision, multi-modal GenAI systems, FastAPI backends, and the React front ends on top.
+**AI/ML & Full-Stack engineer building production software end to end** — real-time computer vision, multi-modal GenAI systems, FastAPI/Django backends, and React/Next.js front ends.
 
 Surat, Gujarat, India · Open to freelance and remote roles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jenish--barvaliya-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/jenish-barvaliya-4b5312369)
 [![GitHub](https://img.shields.io/badge/GitHub-jenish2917-181717?logo=github&logoColor=white)](https://github.com/jenish2917)
 [![Email](https://img.shields.io/badge/Email-jenishbarvaliya2012@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:jenishbarvaliya2012@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%2095100%207247-25D366?logo=whatsapp&logoColor=white)](tel:+919510007247)
+[![Phone](https://img.shields.io/badge/Phone-%2B91%2095100%2007247-25D366?logo=whatsapp&logoColor=white)](tel:+919510007247)
 
 ---
 
@@ -15,16 +15,18 @@ Surat, Gujarat, India · Open to freelance and remote roles
 
 AI/ML engineer with 8+ months building real-time computer vision systems, multi-modal GenAI engines and scalable ML infrastructure. Production work spans zero-latency visual inspection (DINOv2, YOLO, high-speed screen capture), rubric-grounded LLM evaluation, scraping and SEO intelligence pipelines, and FastAPI microservices on cloud GPU clusters. I care about the unglamorous parts: honest error handling, real tests, and systems that say when they are unsure instead of quietly producing something wrong.
 
+**Start here (public code):** [smartgriev](https://github.com/jenish2917/smartgriev) · [a2a-registry](https://github.com/jenish2917/a2a-registry) · [beep-job-feed](https://github.com/jenish2917/beep-job-feed) · [Ashraya_web](https://github.com/jenish2917/Ashraya_web) · [ashwam-ml-assessment](https://github.com/jenish2917/ashwam-ml-assessment) · [code-docgen](https://github.com/jenish2917/code-docgen)
+
 ---
 
 ## Experience
 
 **Freelance AI & Full-Stack Engineer — Independent** · Remote · Aug 2026 – Present
 
-- Built **CADFlow** ([cad-converter](https://github.com/jenish2917/cad-converter)): CAD conversion where every file gets a preflight report with specific warning codes, hard blockers are refused instead of producing silently broken output, and accuracy is never claimed without measured ground truth — backed by a golden regression suite
-- Delivered **NODALALI** ([realestalePlatform](https://github.com/jenish2917/realestalePlatform)), a real estate platform spanning a FastAPI backend (async SQLAlchemy, Alembic, Celery, Redis, Elasticsearch), a React 19 web app and an Expo mobile app from one monorepo
-- Shipped a [social media scheduler](https://github.com/jenish2917/social_media_app) across 13+ platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, per-platform cropping and social listening
-- Built the **[Ashraya Architects](https://architects.ashrayacorporation.com/)** site ([ashraya-architects](https://github.com/jenish2917/ashraya-architects)) for **[Ashraya Corporation](https://ashrayacorporation.com/)** on Next.js 16 / React 19 / Tailwind v4 with client-managed content and a palette derived from the brand logo
+- Built **CADFlow** (`cad-converter`, private): CAD conversion where every file gets a preflight report with specific warning codes, hard blockers are refused instead of producing silently broken output, and accuracy is never claimed without measured ground truth — backed by a golden regression suite
+- Delivered **NODALALI** (private), a real estate platform spanning a FastAPI backend (async SQLAlchemy, Alembic, Celery, Redis, Elasticsearch), a React 19 web app and an Expo mobile app from one monorepo
+- Shipped a **social media scheduler** (private) across 13+ platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, per-platform cropping and social listening
+- Built the **[Ashraya Architects](https://architects.ashrayacorporation.com/)** site (private repo) for **[Ashraya Corporation](https://ashrayacorporation.com/)** on Next.js 16 / React 19 / Tailwind v4 with client-managed content and a palette derived from the brand logo
 - Built **HisaabKaroo** — GST billing, khata ledger, inventory and accounting SaaS for Indian businesses (tax invoices with CGST/SGST/IGST, Rule 46 layouts, party ledgers, day book, GST reports): React + Vite + TypeScript web app, Expo mobile workspace and Postgres backend, built for small businesses replacing Tally/Busy/Zoho Books — 1,700+ commits
 - Client work is under NDA; architecture and code walkthroughs available on request
 
@@ -49,11 +51,11 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 | Repository | What it does | Stack |
 |---|---|---|
 | **[smartgriev](https://github.com/jenish2917/smartgriev)** | AI civic grievance platform for Indian citizens: complaints in 12 Indian languages, Gemini chatbot, YOLOv8 image defect analysis, multilingual sentiment at 87% accuracy, voice and image input, GPS capture, live tracking. 140+ Playwright E2E tests. | React · TypeScript · Django REST · Gemini |
-| **[EasyArch](https://github.com/jenish2917/EasyArch)** *(private)* | Architectural design automation: DINOv2 floorplan vectorisation to DWG with 95%+ category accuracy, multi-task PyTorch model with progressive resolution training (128→384px), 70% loss improvement | PyTorch · DINOv2 · CAD |
-| **[cad-converter](https://github.com/jenish2917/cad-converter)** *(private)* | CADFlow — honest CAD conversion: per-file preflight report with specific warning codes, hard blockers refused instead of producing silently broken output, golden regression suite, no accuracy claim without measured ground truth | Python · CAD tooling |
+| **EasyArch** *(private)* | Architectural design automation: DINOv2 floorplan vectorisation to DWG with 95%+ category accuracy, multi-task PyTorch model with progressive resolution training (128→384px), 70% loss improvement | PyTorch · DINOv2 · CAD |
+| **CADFlow** *(private)* | Honest CAD conversion: per-file preflight report with specific warning codes, hard blockers refused instead of producing silently broken output, golden regression suite, no accuracy claim without measured ground truth | Python · CAD tooling |
 | **[computer-vision](https://github.com/jenish2917/computer-vision)** | Detection, segmentation, training and evaluation experiments | Python · OpenCV · PyTorch |
 | **[ashwam-ml-assessment](https://github.com/jenish2917/ashwam-ml-assessment)** | Evidence-grounded extraction, stability analysis and production monitoring exercises, each with its own CLI package | Python |
-| **[mitting_angent](https://github.com/jenish2917/mitting_angent)** *(private)* | Action-item detection dataset — 1M labelled examples across corporate, government, tech, academic and healthcare text, built for BERT training | Python · BERT |
+| **Action-Item Detection Dataset** *(private)* | Action-item detection dataset — 1M labelled examples across corporate, government, tech, academic and healthcare text, built for BERT training | Python · BERT |
 | **[agent](https://github.com/jenish2917/agent)** | Coding assistant running on a free local GLM-4 model, no paid APIs | Python · GLM-4 |
 | **[dream11-team-predictor](https://github.com/jenish2917/dream11-team-predictor)** | ML model predicting optimal Dream11 fantasy teams for IPL matches | Python · JavaScript |
 | **[movie_recomendation_system](https://github.com/jenish2917/movie_recomendation_system)** | Streamlit app recommending movies by similarity | Python · Streamlit |
@@ -64,12 +66,12 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 
 | Repository | What it does | Stack |
 |---|---|---|
-| **[a2a-registry](https://github.com/jenish2917/a2a-registry)** | Production-ready Agent Registry for the A2A protocol: registration, skill/tag discovery, semantic search over embeddings, health monitoring, Docker deploy, sub-100ms queries | TypeScript · PostgreSQL · pgvector · Redis |
-| **[HisaabKaroo](https://hisabkaroo.ashrayacorporation.com)** *([Billing-software](https://github.com/vasantbhaibarvaliya-alt/Billing-software), private — hosted under a partner account)* | GST billing and khata/accounting SaaS for Indian businesses: tax invoices with CGST/SGST/IGST, Rule 46 layout and amount in words, purchase bills, inventory, party ledgers, payments and GST reports. [Live product](https://hisabkaroo.ashrayacorporation.com) | React · Vite · TypeScript · Expo · Postgres |
-| **[realestalePlatform](https://github.com/jenish2917/realestalePlatform)** *(private)* | NODALALI real estate monorepo: FastAPI backend with async SQLAlchemy, Alembic, Celery, Redis and Elasticsearch; React 19 web app; Expo mobile app | FastAPI · React 19 · Expo |
-| **[social_media_app](https://github.com/jenish2917/social_media_app)** *(private)* | Scheduler across 13+ social platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, media library with per-platform cropping, and social listening | Django · React · Vite · Gemini |
-| **[ashraya-architects](https://github.com/jenish2917/ashraya-architects)** *(private)* | Architecture studio site for [Ashraya Corporation](https://ashrayacorporation.com/): Next.js 16 / React 19 / Tailwind v4 with an HCP content structure, client-managed content and a palette derived from the logo. [Live site](https://architects.ashrayacorporation.com/) | Next.js · React 19 · Tailwind |
-| **[news-app](https://github.com/jenish2917/news-app)** *(private)* | Privacy-focused Android app with encrypted messaging, calls and media sharing | Python · Android |
+| **[a2a-registry](https://github.com/jenish2917/a2a-registry)** | Production-ready Agent Registry for the A2A protocol: registration, skill/tag discovery, semantic search over embeddings, health monitoring, Docker deploy, sub-100ms queries | Python · TypeScript · PostgreSQL · pgvector · Redis |
+| **[HisaabKaroo](https://hisabkaroo.ashrayacorporation.com)** *(private — partner repo)* | GST billing and khata/accounting SaaS for Indian businesses: tax invoices with CGST/SGST/IGST, Rule 46 layout and amount in words, purchase bills, inventory, party ledgers, payments and GST reports. [Live product](https://hisabkaroo.ashrayacorporation.com) | React · Vite · TypeScript · Expo · Postgres |
+| **NODALALI** *(private)* | Real estate monorepo: FastAPI backend with async SQLAlchemy, Alembic, Celery, Redis and Elasticsearch; React 19 web app; Expo mobile app | FastAPI · React 19 · Expo |
+| **Social Media Scheduler** *(private)* | Scheduler across 13+ social platforms with a Gemini + Imagen 4 image pipeline, 24 marketing strategies, media library with per-platform cropping, and social listening | Django · React · Vite · Gemini |
+| **Ashraya Architects** *(private)* | Architecture studio site for [Ashraya Corporation](https://ashrayacorporation.com/): Next.js 16 / React 19 / Tailwind v4 with an HCP content structure, client-managed content and a palette derived from the logo. [Live site](https://architects.ashrayacorporation.com/) | Next.js · React 19 · Tailwind |
+| **Privacy Messaging App** *(private)* | Privacy-focused Android app with encrypted messaging, calls and media sharing | Python · Android |
 | **[code-docgen](https://github.com/jenish2917/code-docgen)** | Upload source code, get structured documentation back | Django REST · React · DeepSeek |
 | **[Ashraya_web](https://github.com/jenish2917/Ashraya_web)** | React + Vite build for [Ashraya Architects](https://architects.ashrayacorporation.com/) ([Ashraya Corporation](https://ashrayacorporation.com/)) | React · Vite |
 
@@ -89,7 +91,7 @@ AI/ML engineer with 8+ months building real-time computer vision systems, multi-
 ## Education
 
 **B.Tech, Information Technology** — Sarvajanik College of Engineering and Technology, Surat
-Expected graduation May 2026 · CGPA 9.34 / 10
+Graduated May 2026 · CGPA 9.34 / 10
 
 ## Certifications
 
@@ -123,7 +125,7 @@ Expected graduation May 2026 · CGPA 9.34 / 10
 ## Currently
 
 - Building CAD conversion tooling with a quality-first pipeline: preflight validation, golden regression tests, honest confidence reporting
-- 5,800+ contributions in 2026 across client and personal work
+- 6,400+ contributions in the last year across client and personal work
 - Taking on freelance projects — AI features, document automation, full-stack builds
 
 <sub>If you are hiring for something involving AI that has to work in production, not just in a demo — that is the work I want.</sub>
